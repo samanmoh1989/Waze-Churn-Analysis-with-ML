@@ -1,4 +1,9 @@
 # Waze User Churn Prediction (Portfolio Project)
+![Python](https://img.shields.io/badge/Python-3.10+-blue.svg)
+![Jupyter Notebook](https://img.shields.io/badge/Jupyter-Notebook-orange.svg)
+![scikit--learn](https://img.shields.io/badge/scikit--learn-1.4+-green.svg)
+![License](https://img.shields.io/badge/License-MIT-yellow.svg)
+![Kaggle Dataset](https://img.shields.io/badge/Data-Kaggle-blue.svg)
 
 Predicting whether a Waze user will **churn** (stop using the app) using classical ML models—**Random Forest** and **XGBoost**—with an emphasis on **recall** (catching churners).
 
